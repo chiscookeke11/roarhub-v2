@@ -1,36 +1,62 @@
-import Image from "next/image";
-import Button from "./ui/CustomButton";
-import Link from "next/link";
+"use client";
 
+import Image from "next/image";
+import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 
 export default function Hero() {
+    const { scrollY } = useScroll();
+    const spring = { stiffness: 500, damping: 30, mass: 0.5 };
+
+    // Image scale (same as before, with easing)
+    const scale = useSpring(useTransform(scrollY, [0, 400], [1, 0.7]), spring);
+
+    // Overlay: fades out and drifts up/left as you scroll
+    const opacity = useSpring(useTransform(scrollY, [0, 300], [1, 0]), spring);
+    const y = useSpring(useTransform(scrollY, [0, 400], [0, -200]), spring);
+    const x = useSpring(useTransform(scrollY, [0, 400], [0, -100]), spring);
+
     return (
-        <section id="hero" className=" w-full h-screen flex items-center px-[5%] lg:px-[10%] relative pt-20">
+        <section className="relative w-full h-[calc(100vh+700px)]">
+            <div className="sticky top-0 w-full h-screen flex items-center justify-center">
+                <motion.div
+                    style={{ scale }}
+                    className="relative w-full h-full max-w-380 rounded-[48px] overflow-hidden will-change-transform"
+                >
+                    <Image
+                        src="/homepage/hero-image.png"
+                        alt="Roar Hub image"
+                        fill
+                        priority
+                        className="object-cover object-center"
+                    />
 
-            <div className=" w-full h-full absolute inset-0 " >
-                <Image src={"/homepage/roarhub-image.jpg"} alt="Hero image" fill className="brightness-70 object-center object-cover " />
+                    <motion.div
+
+                        className="absolute inset-0 bg-black/50 flex flex-col items-start justify-end py-30 px-12"
+                    >
+                        <motion.h1
+                            style={{
+                                opacity, x, y,
+                            }}
+                            className="text-[144px] font-black text-white leading-[105%]">Roar</motion.h1>
+                        <motion.h1
+                            style={{ opacity, x, y }}
+                            className="text-[144px] font-black text-white leading-[105%]">Nigeria</motion.h1>
+                        <motion.h1
+                            style={{ opacity, x, y }}
+                            className="text-[144px] font-black text-[#0d6efd] leading-[105%]">Hub</motion.h1>
+
+
+                        <motion.p
+                            style={{ opacity, x, y }}
+                            className="text-white font-medium text-2xl max-w-110">
+                            Innovate, Create
+                            & Roar.
+                        </motion.p>
+                    </motion.div>
+
+                </motion.div>
             </div>
-
-            <div className="absolute inset-0 bg-[#091E3E]/35 "></div>
-
-
-            <div className="w-full  flex flex-col items-start gap-1 z-10 " >
-                <h3 className="text-[#0d6efd] font-semibold text-xl uppercase font-plus-jakarta "  >Empowering West Africa</h3>
-                <h1 className=" text-[35px] md:text-[70px] text-white font-outfit font-bold "  >Innovate, Create
-                    <br />   & <span className="text-[#0d6efd]" >Roar.</span></h1>
-
-                <p className="text-[#ffffff80] text-base md:text-xl font-plus-jakarta max-w-214 " >The first University-embedded hub in West Africa, transforming bold ideas into world-class startups.</p>
-
-
-
-                <div className=" w-fit flex items-center justify-start gap-4 md:gap-6 font-outfit mt-5 "  >
-                    <Button variant="primary" className=" md:text-lg bg-[#06a3da] " >Join the Hub</Button>
-                    <Link href={"#whoWeAre"}><Button variant="outline" className=" md:text-lg " >Our Story</Button></Link>
-                </div>
-
-            </div>
-
-
         </section>
-    )
+    );
 }

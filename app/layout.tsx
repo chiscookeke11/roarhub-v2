@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Outfit, Plus_Jakarta_Sans } from "next/font/google";
+import { Barlow_Condensed, Geist, Geist_Mono, Outfit, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/ui/Navabar";
+import Navbar from "@/components/ui/Navbar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,6 +23,13 @@ const oufit = Outfit({
   subsets: ["latin"]
 })
 
+
+const barlow = Barlow_Condensed({
+  variable: "--font-barlow",
+  subsets: ["latin", "latin-ext"],
+  weight: ["800", "400", "500"]
+})
+
 export const metadata: Metadata = {
   title: "Roar Hub Nigeria",
   description: "",
@@ -36,9 +43,14 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${jakarta.variable} ${oufit.variable}  h-full antialiased`}
+      className={`${geistSans.variable}
+      ${geistMono.variable}
+      ${jakarta.variable}
+       ${oufit.variable}
+       ${barlow.variable}
+       h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="relative bg-white ">
         <Navbar />
         {children}</body>
     </html>
