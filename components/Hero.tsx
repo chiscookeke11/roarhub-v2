@@ -20,7 +20,7 @@ export default function Hero() {
             <div className="sticky top-0 w-full h-screen flex items-center justify-center">
                 <motion.div
                     style={{ scale }}
-                    className="relative w-full h-full max-w-380 rounded-[48px] overflow-hidden will-change-transform"
+                    className="relative w-full h-[74%] md:h-full max-w-380 rounded-3xl md:rounded-[48px] overflow-hidden will-change-transform"
                 >
                     <Image
                         src="/homepage/hero-image.png"
@@ -32,24 +32,24 @@ export default function Hero() {
 
                     <motion.div
 
-                        className="absolute inset-0 bg-black/50 flex flex-col items-start justify-end py-30 px-12"
+                        className="absolute inset-0 bg-black/50 flex flex-col items-start justify-center md:justify-end py-15 md:py-30 px-4 md:px-12"
                     >
                         <motion.h1
                             style={{
                                 opacity, x, y,
                             }}
-                            className="text-[144px] font-black text-white leading-[105%]">Roar</motion.h1>
+                            className=" text-[72px] md:text-[144px] font-black text-white leading-[105%]">Roar</motion.h1>
                         <motion.h1
                             style={{ opacity, x, y }}
-                            className="text-[144px] font-black text-white leading-[105%]">Nigeria</motion.h1>
+                            className="text-[72px] md:text-[144px] font-black text-white leading-[105%]">Nigeria</motion.h1>
                         <motion.h1
                             style={{ opacity, x, y }}
-                            className="text-[144px] font-black text-[#0d6efd] leading-[105%]">Hub</motion.h1>
+                            className="text-[72px] md:text-[144px] font-black text-[#0d6efd] leading-[105%]">Hub</motion.h1>
 
 
                         <motion.p
                             style={{ opacity, x, y }}
-                            className="text-white font-medium text-2xl max-w-110">
+                            className="text-white font-medium text-xl md:text-2xl max-w-110">
                             Innovate, Create
                             & Roar.
                         </motion.p>

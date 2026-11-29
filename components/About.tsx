@@ -56,12 +56,12 @@ export default function About() {
 
             <div className="w-full max-w-360 flex flex-col items-start gap-5">
 
-                <h3 className="text-[#96a0a7] text-2xl ">
+                <h3 className="text-[#96a0a7] text-xl md:text-2xl ">
                     Empowering West Africa
                 </h3>
 
 
-                <h2 className="w-[70%] text-[60px] text-[#f2eee6] font-medium leading-[105%]">
+                <h2 className=" md:w-[70%] text-3xl md:text-[60px] text-[#f2eee6] font-medium leading-[105%]">
                     The first University-embedded hub in West Africa,
                     transforming bold ideas into world-class startups.
                 </h2>
@@ -69,7 +69,7 @@ export default function About() {
 
                 <div
                     ref={targetRef}
-                    className="w-full relative h-[300vh] mt-10"
+                    className="w-full relative h-[300vh]  md:mt-10"
                 >
 
                     <div
@@ -80,13 +80,13 @@ export default function About() {
                         <motion.div
                             ref={galleryRef}
                             style={{ x }}
-                            className="flex items-start gap-25 h-full py-10 px-4 w-max"
+                            className="flex items-start gap-10 md:gap-25 h-full py-10 px-4 w-max"
                         >
                             {images.map((image, i) => (
                                 <div
                                     key={i}
                                     style={{ rotate: `${image.rotation}deg` }}
-                                    className="w-120 h-150 bg-amber-700 relative shrink-0 overflow-hidden rounded-4xl"
+                                    className=" w-70 h-70 md:w-120 md:h-150 bg-amber-700 relative shrink-0 overflow-hidden rounded-lg md:rounded-4xl"
                                 >
                                     <Image
                                         src={image.image}
