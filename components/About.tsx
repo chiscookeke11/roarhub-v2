@@ -4,6 +4,7 @@
 import { useScroll, useTransform, motion } from "framer-motion";
 import Image from "next/image";
 import { useRef, useState, useEffect } from "react";
+import Button from "./ui/Button";
 
 const images = [
     { image: "/about-images/image1.webp", rotation: -3 },
@@ -86,7 +87,7 @@ export default function About() {
                                 <div
                                     key={i}
                                     style={{ rotate: `${image.rotation}deg` }}
-                                    className=" w-70 h-70 md:w-120 md:h-150 bg-amber-700 relative shrink-0 overflow-hidden rounded-lg md:rounded-4xl"
+                                    className=" w-70 h-70 md:w-120 md:h-150 bg-gray-200 relative shrink-0 overflow-hidden rounded-lg md:rounded-4xl"
                                 >
                                     <Image
                                         src={image.image}
@@ -98,6 +99,19 @@ export default function About() {
                                     />
                                 </div>
                             ))}
+
+                            <div
+                                style={{ rotate: `2deg` }}
+                                className=" w-70 h-70 md:w-120 md:h-150  relative px-6 flex flex-col gap-2 items-start justify-center
+                                 shrink-0 overflow-hidden rounded-lg md:rounded-4xl"
+                            >
+
+                                <h4 className="font-extrabold text-3xl md:text-6xl " >Want to</h4>
+                                <h4 className="font-extrabold text-3xl md:text-6xl text-[#0d6efd] " >Learn more?</h4>
+                                <Button className="mt-4  md:text-2xl px-7!  " >
+                                    Contact Us
+                                </Button>
+                            </div>
                         </motion.div>
 
                     </div>

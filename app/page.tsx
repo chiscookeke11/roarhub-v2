@@ -1,5 +1,6 @@
 import About from "@/components/About";
 import Hero from "@/components/Hero";
+import OurPillars from "@/components/OurPillars";
 import WhoWeAre from "@/components/WhoWeAre";
 
 
@@ -11,11 +12,7 @@ export default function Home() {
       <Hero />
       <About />
       <WhoWeAre />
-
-
-
-
-
+      <OurPillars />
     </div>
   )
 }

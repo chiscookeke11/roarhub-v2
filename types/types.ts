@@ -28,3 +28,11 @@ export type EventRecord = {
   created_at?: string;
   updated_at?: string;
 };
+
+
+export interface our_pillars_types {
+  title: string
+  content: string,
+  icon: string,
+  rotate: number
+}

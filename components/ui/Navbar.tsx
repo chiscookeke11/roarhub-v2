@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import Button from "./Button";
+import Link from "next/link";
 
 export default function Navbar() {
     const { scrollY } = useScroll();
@@ -33,13 +34,15 @@ export default function Navbar() {
                 bg-[#080e13b8] fixed top-5 left-1/2 -translate-x-1/2 py-2 md:py-3 px-4 md:px-7
                 rounded-[100px] border border-white/30 font-barlow z-10"
         >
-            <Image
-                src="/logo/roar-logo-white.png"
-                width={500}
-                height={500}
-                alt="logo"
-                className="w-20 md:w-24.25"
-            />
+            <Link href={"/"} >
+                <Image
+                    src="/logo/roar-logo-white.png"
+                    width={500}
+                    height={500}
+                    alt="logo"
+                    className="w-20 md:w-24.25"
+                />
+            </Link>
 
             <ul>list</ul>
 
