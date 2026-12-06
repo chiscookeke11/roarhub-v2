@@ -11,7 +11,7 @@ export default function OurPillars() {
 
 
             <div className="h-screen sticky top-0 flex flex-col gap-1 items-center justify-center  "  >
-                <h1 className="text-[3em]! lg:text-[9.75em]! font-bold opacity-80 " > What Drives Us </h1>
+                <h1 className="text-[3em]! lg:text-[9.75em]! font-bold opacity-80 " > Our Pillars </h1>
             </div>
 
             {our_pillars.map((data, index) => (
