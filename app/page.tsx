@@ -4,6 +4,7 @@ import OurEcosystem from "@/components/OurEcosystem";
 import OurPillars from "@/components/OurPillars";
 import WhoWeAre from "@/components/WhoWeAre";
 import Team from "../components/Team";
+import CTASection from "@/components/CTASection";
 
 
 
@@ -17,6 +18,7 @@ export default function Home() {
       <OurPillars />
       <OurEcosystem />
       <Team />
+      <CTASection />
     </div>
   )
 }
