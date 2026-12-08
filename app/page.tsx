@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import OurEcosystem from "@/components/OurEcosystem";
 import OurPillars from "@/components/OurPillars";
 import WhoWeAre from "@/components/WhoWeAre";
+import Team from "../components/Team";
 
 
 
@@ -15,6 +16,7 @@ export default function Home() {
       <WhoWeAre />
       <OurPillars />
       <OurEcosystem />
+      <Team />
     </div>
   )
 }
