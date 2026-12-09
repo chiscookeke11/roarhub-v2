@@ -36,3 +36,12 @@ export interface our_pillars_types {
   icon: string,
   rotate: number
 }
+
+
+export interface Blog_Preview {
+  image: string;
+  title: string;
+  excerpt: string;
+  id: string;
+  created_at: Date
+}

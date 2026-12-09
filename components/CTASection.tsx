@@ -5,7 +5,7 @@ import Button from "./ui/Button";
 export default function CTASection() {
     return (
         <section className=" w-full max-w-340 flex flex-col items-center mx-auto bg-white border-[1.12px]
-        border-[#000000]  rounded-[20px] py-16 px-4 text-black mt-28 md:mt-4 text-center gap-2
+        border-[#000000]  rounded-[20px] py-28 px-4 text-black mt-28 md:mt-4 text-center gap-2
         " >
             <h2 className="  text-3xl md:text-[56px] font-semibold  leading-[105%] " >Ready to Build the Future?</h2>
             <p className="w-[90%] text-xl  md:text-2xl font-normal  mt-3 ">
