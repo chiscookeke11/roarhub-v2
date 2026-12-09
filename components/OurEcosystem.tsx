@@ -5,7 +5,7 @@ import Button from "./ui/Button";
 
 export default function OurEcosystem() {
     return (
-        <section className="w-full flex flex-col md:flex-row items-center justify-center px-3 py-5 gap-10  " >
+        <section className="w-full flex flex-col md:flex-row items-center justify-center px-3 py-5 gap-10   " >
 
 
             <div className="w-full max-w-3xl  flex flex-col items-start gap-5  " >
@@ -23,7 +23,7 @@ export default function OurEcosystem() {
                     their founders, and their journey through the Roar Nigeria Hub.</p>
 
                 <Button className="rounded-xl text-xl text-white font-medium! mt-3 " >
-                    view Startup Directory (PDF)
+                    View Startup Directory (PDF)
                 </Button>
 
             </div>

@@ -44,9 +44,9 @@ export default function Navbar() {
                 />
             </Link>
 
-            <ul>list</ul>
+            <ul></ul>
 
-            <Button type="submit">Submit</Button>
+            <Button type="submit">Contact Us</Button>
         </motion.nav>
     );
 }

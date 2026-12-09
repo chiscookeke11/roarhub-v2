@@ -15,7 +15,7 @@ export default function BlogCard({ data }: BlogCardProps) {
 
             <div className=" h-full w-full rounded-xl flex flex-col items-start gap-3 p-1.5 justify-between " >
 
-                <div className=" w-full max-w-140 h-105 bg-gray-600 mb-4 rounded-2xl relative overflow-hidden " >
+                <div className=" w-full mx-auto max-w-xs md:max-w-140 h-65 md:h-105 bg-gray-600 mb-4 rounded-2xl relative overflow-hidden " >
                     <Image
                         src={data.image}
                         alt={`${data.title}-image`}

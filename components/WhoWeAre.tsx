@@ -10,7 +10,7 @@ export default function WhoWeAre() {
             <div className="w-full h-fit max-w-350 flex  flex-col md:flex-row items-center justify-between gap-8 md:gap-16  mx-auto  ">
 
                 <div className=" md:basis-[40%]  flex flex-col items-start gap-2 md:gap-4  " >
-                    <h4 className="text-[#0d6efd] text-xl md:text-2xl  " >Who We Are</h4>
+                    {/* <h4 className="text-[#0d6efd] text-xl md:text-2xl  " >Who We Are</h4> */}
                     <h2 className=" text-3xl md:text-[56px] font-semibold text-white  leading-[105%] " >Innovation Embedded in Academia</h2>
                     <p className=" text-xl  md:text-2xl font-normal text-[#96a0a7] mt-3 ">Roar Nigeria Hub is a community that provides professional support to
                         technology enabled start-ups, researchescls, entrepreneurs and SME'S.</p>
