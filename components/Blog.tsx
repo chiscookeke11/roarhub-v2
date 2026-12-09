@@ -38,7 +38,7 @@ export default function Blog() {
             <h2 className=" text-3xl md:text-[56px] font-semibold text-white  leading-[105%] " >Life at Roar Hub</h2>
             <p className=" max-w-2xl text-xl  md:text-2xl font-normal text-[#96a0a7]  ">From exciting events and transformative programmes to inspiring
                 stories and community milestones,
-                discover what's happening at Roar Hub Nigeria.</p>
+                discover what&apos;s happening at Roar Hub Nigeria.</p>
 
             <Button className="ml-auto rounded-sm text-lg md:text-xl font-medium! " >
                 View All</Button>
