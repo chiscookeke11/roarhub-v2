@@ -1,75 +1,37 @@
-import { Download, Rocket } from "lucide-react";
-import Button from "./ui/CustomButton";
-import Image from "next/image";
-
+import StartupsCarousel from "./StartupCarousel";
+import Button from "./ui/Button";
 
 
 
 export default function OurEcosystem() {
     return (
-        <section id="ecosystem" className="w-full text-white px-[5%] md:px-[12%] font-plus-jakarta mt-10 grid grid-cols-1 lg:grid-cols-2 place-items-center justify-items-center gap-10 py-16 md:py-24 "  >
-
-            <div className=" w-full flex flex-col items-start gap-4 " >
-                <h4 className="text-[#0e6efd] text-base md:text-xl font-semibold uppercase " >Our Ecosystem</h4>
-                <h2 className="text-[#2c3e50] text-2xl md:text-[38px] font-bold max-w-129 " >Meet Our Portfolio Startups</h2>
+        <section className="w-full flex flex-col md:flex-row items-center justify-center px-3 py-5 gap-10   " >
 
 
-                <p className="text-base md:text-xl text-[#2c3e50] font-normal mt-3 max-w-156 "  >
-                    From FinTech to AgriTech, we have nurtured a diverse range of technology-driven ventures that are solving real-world problems across West Africa.
-                    <br />
-                    <br />
+            <div className="w-full max-w-3xl  flex flex-col items-start gap-5  " >
+                <h4 className="text-[#0d6efd] text-xl md:text-2xl  " >Our Ecosystem</h4>
+                <h2 className="  text-3xl md:text-[56px] font-semibold text-white  leading-[105%] " >
+                    Meet Our Portfolio Startups</h2>
 
-                    Our comprehensive portfolio directory contains detailed information about our graduated startups, their founders, and their journey through the Roar Nigeria Hub.
+                <p className="w-[90%] text-xl  md:text-2xl font-normal text-[#96a0a7] mt-3 ">
+                    From FinTech to AgriTech, we have nurtured a diverse range of technology-driven
+                    ventures that are solving real-world problems across West Africa.</p>
 
-                </p>
+                <p className="w-[90%] text-xl  md:text-2xl font-normal text-[#96a0a7] " >
+                    Our comprehensive portfolio directory contains
+                    detailed information about our graduated startups,
+                    their founders, and their journey through the Roar Nigeria Hub.</p>
 
-
-                <a
-                    href="/pdf/startups.pdf"
-                    download
-                >
-                    <Button
-                        className="text-lg mt-4 py-4 font-semibold bg-[#06a3da] hover:bg-[#06a3da]
-transition-all duration-200 ease-in-out hover:brightness-110 text-white *:
-shadow-[0_4px_14px_rgba(6,163,218,0.5)]
-"
-                    >
-                        View Startup Directory (PDF)</Button>
-                </a>
+                <Button className="rounded-xl text-xl text-white font-medium! mt-3 " >
+                    View Startup Directory (PDF)
+                </Button>
 
             </div>
 
 
-
-
-
-
-
-            <div className="w-full h-full bg-[#f8f9fa] p-12 flex flex-col items-center justify-center  text-center " >
-
-                <span className="shrink-0 size-25 bg-[#06A3DA1A] flex items-center justify-center rounded-2xl text-[#06a3da] " >
-                    <Rocket size={40} />
-                </span>
-
-                <h2 className="text-[#2c3e50] text-2xl md:text-2xl font-bold max-w-129 mt-4 " >Startups Directory</h2>
-                <p className="text-sm md:text-base text-[#2c3e50] font-normal mt-3 max-w-131.5 mb-5 "  >Click below to access the full list of groundbreaking companies born within our hub.</p>
-
-
-                <Image src={"/homepage/adobe.png"} alt="pdf icon" width={200} height={200} className=" size-23 object-cover object-center animate-pulse " />
-
-
-                <a
-                    href="/pdf/startups.pdf"
-                    download
-                    className="text-[#0e6efd] flex items-center justify-center gap-2 font-semibold cursor-pointer text-base mt-5"
-                >
-                    <Download size={15} />
-                    Download for Offline Viewing
-                </a>
-
+            <div className="w-full h-80 md:h-120  max-w-2xl bg-gray-400 flex flex-col items-center justify-center rounded-sm overflow-hidden " >
+                <StartupsCarousel />
             </div>
-
-
 
 
         </section>

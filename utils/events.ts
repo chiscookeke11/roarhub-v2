@@ -34,7 +34,7 @@ export const formatListDate = (value: string, showTime: boolean = false) => {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return "Unknown";
   return date.toLocaleDateString("en-US", {
-    month: "short",
+    month: "long",
     day: "numeric",
     year: "numeric",
     hour: showTime ? "2-digit" : undefined,

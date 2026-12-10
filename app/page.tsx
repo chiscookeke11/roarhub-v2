@@ -1,25 +1,28 @@
-import OurPillars from "@/components/OurPillars";
-import Hero from "../components/Hero";
-import WhoWeAre from "@/components/WhoWeAre";
+import About from "@/components/About";
+import Hero from "@/components/Hero";
 import OurEcosystem from "@/components/OurEcosystem";
+import OurPillars from "@/components/OurPillars";
+import WhoWeAre from "@/components/WhoWeAre";
+import Team from "../components/Team";
 import CTASection from "@/components/CTASection";
-import Leadership from "@/components/Leadership";
-import Footer from "@/components/ui/Footer";
-import Events from "@/components/Events";
+import Blog from "@/components/Blog";
+import ScrollingText from "@/components/ScrollingText";
 
 
 
 export default function Home() {
   return (
-    <div className="w-full bg-white h-full " >
+    <div className="w-full  font-barlow " >
+
       <Hero />
+      <About />
       <WhoWeAre />
       <OurPillars />
       <OurEcosystem />
+      <Team />
+      <Blog />
       <CTASection />
-      <Events />
-      <Leadership />
-      <Footer />
+      <ScrollingText />
     </div>
   )
 }
