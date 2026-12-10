@@ -44,7 +44,7 @@ export default function Blog() {
                 View All</Button>
 
             <div className="w-full mt-10 grid grid-cols-1 md:grid-cols-3 place-items-center justify-center gap-7   "  >
-                {blogs?.map((blog) => (
+                {blogs?.slice(0, 3).map((blog) => (
                     <BlogCard key={blog.id} data={blog} />
                 ))}
             </div>

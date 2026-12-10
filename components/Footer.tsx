@@ -6,7 +6,7 @@ import { BsInstagram, BsLinkedin, BsTwitterX } from "react-icons/bs";
 
 export default function Footer() {
     return (
-        <footer className="w-full px-3 md:px-[2%] py-3 flex flex-col items-center gap-7
+        <footer className="w-full px-3 md:px-[2%] py-3 flex flex-col items-center
           bg-[#080e13b8] mt-5 md:mt-30 font-barlow text-white  " >
 
 
@@ -36,29 +36,21 @@ export default function Footer() {
 
                 <div className="flex flex-row items-start md:items-center gap-3 md:gap-5 ">
 
-                    <a href="#">
+                    <a href="https://x.com/roarnigeriahub" target="_blank" referrerPolicy="no-referrer">
                         <BsTwitterX className=" md:size-5 " />
                     </a>
 
-                    <a href="#">
+                    <a href="https://www.instagram.com/roarnigeriahub/" target="_blank" referrerPolicy="no-referrer">
                         <BsInstagram className=" md:size-5 " />
                     </a>
 
-                    <a href="#">
+                    <a href="https://www.linkedin.com/in/roar-hub-nigeria-b36271410/" target="_blank" referrerPolicy="no-referrer">
                         <BsLinkedin className=" md:size-5 " />
                     </a>
                 </div>
 
 
             </div>
-
-            <hr className="w-full border border-white/20 h-0  " />
-
-            <small className="text-base font-normal opacity-80 " >
-                © {new Date().getFullYear()}
-                {" "}
-                ROAR HUB NIGERIA. Designed for the future.</small>
-
 
         </footer>
     )
