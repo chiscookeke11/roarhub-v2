@@ -20,7 +20,7 @@ export default function Hero() {
             <div className="sticky top-0 w-full h-screen flex items-center justify-center">
                 <motion.div
                     style={{ scale }}
-                    className="relative w-full h-[74%] md:h-[97%] max-w-380 rounded-3xl md:rounded-[48px] overflow-hidden will-change-transform"
+                    className="relative w-full h-[73%] md:h-[97%] max-w-380 rounded-3xl md:rounded-[48px] overflow-hidden will-change-transform"
                 >
                     <Image
                         src="/homepage/image5.webp"

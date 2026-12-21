@@ -45,15 +45,15 @@ export default function Footer() {
                 <div className="flex flex-row items-start md:items-center gap-3 md:gap-5 ">
 
                     <a href="https://x.com/roarnigeriahub" target="_blank" referrerPolicy="no-referrer">
-                        <BsTwitterX className=" md:size-5 " />
+                        <BsTwitterX className=" size-6 md:size-5 " />
                     </a>
 
                     <a href="https://www.instagram.com/roarnigeriahub/" target="_blank" referrerPolicy="no-referrer">
-                        <BsInstagram className=" md:size-5 " />
+                        <BsInstagram className=" size-6 md:size-5 " />
                     </a>
 
                     <a href="https://www.linkedin.com/in/roar-hub-nigeria-b36271410/" target="_blank" referrerPolicy="no-referrer">
-                        <BsLinkedin className=" md:size-5 " />
+                        <BsLinkedin className=" size-6 md:size-5 " />
                     </a>
                 </div>
 

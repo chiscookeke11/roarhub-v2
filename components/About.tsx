@@ -53,7 +53,7 @@ export default function About() {
     );
 
     return (
-        <section className="w-full flex flex-col items-center justify-center px-3 py-5 mt-30">
+        <section className="w-full flex flex-col items-center justify-center px-3 py-5 mt-20 md:mt-30">
 
             <div className="w-full max-w-360 flex flex-col items-start gap-5">
 

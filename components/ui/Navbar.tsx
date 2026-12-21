@@ -31,7 +31,7 @@ export default function Navbar() {
                 "--nav-w-md": desktopWidth,
             } as React.CSSProperties}
             className="w-(--nav-w-sm) md:w-(--nav-w-md) flex items-center justify-between gap-10
-                bg-[#080e13b8] fixed top-5 left-1/2 -translate-x-1/2 py-2 md:py-3 px-4 md:px-7
+                bg-[#080e13b8] fixed top-2.5 md:top-5 left-1/2 -translate-x-1/2 py-2 md:py-3 px-4 md:px-7
                 rounded-[100px] border border-white/30 font-barlow z-10"
         >
             <Link href={"/"} >

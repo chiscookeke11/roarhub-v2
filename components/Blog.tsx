@@ -5,6 +5,7 @@ import BlogCard from "./ui/BlogCard";
 import Button from "./ui/Button";
 import { Blog_Preview } from "@/types/types";
 import { supabase } from "@/utils/supabase/client";
+import Link from "next/link";
 
 
 
@@ -16,7 +17,7 @@ export default function Blog() {
         const fetchEvents = async () => {
             const { data, error } = await supabase
                 .from("events")
-                .select("id, image, title, excerpt, created_at")
+                .select("id, image, title, excerpt, created_at, slug")
                 .order("date", { ascending: false });
 
             if (error) {
@@ -40,8 +41,12 @@ export default function Blog() {
                 stories and community milestones,
                 discover what&apos;s happening at Roar Hub Nigeria.</p>
 
-            <Button className="ml-auto rounded-sm text-lg md:text-xl font-medium! " >
-                View All</Button>
+            <Link
+                className="ml-auto"
+                href={"/blog"} >
+                <Button className=" rounded-sm text-lg md:text-xl font-medium! " >
+                    View All</Button>
+            </Link>
 
             <div className="w-full mt-10 grid grid-cols-1 md:grid-cols-3 place-items-center justify-center gap-7   "  >
                 {blogs?.slice(0, 3).map((blog) => (
