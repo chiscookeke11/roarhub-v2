@@ -6,7 +6,7 @@ import PillarCard from "./ui/PillarsCard";
 
 export default function OurPillars() {
     return (
-        <section className=" py-40 flex items-center justify-center relative flex-col">
+        <section className=" py-20 md:py-40 flex items-center justify-center relative flex-col">
 
 
 
@@ -17,7 +17,7 @@ export default function OurPillars() {
             {our_pillars.map((data, index) => (
                 <div
                     key={index}
-                    className="w-full h-screen flex items-center justify-center sticky top-0 px-[4%] "
+                    className="w-full h-[80vh] md:h-screen flex items-center justify-center sticky top-0 px-[4%] "
                 >
                     <PillarCard data={data} />
                 </div>

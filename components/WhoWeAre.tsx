@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function WhoWeAre() {
     return (
-        <section className="w-full flex flex-col items-center justify-center px-3 py-5 mt-40 font-barlow " >
+        <section className="w-full flex flex-col items-center justify-center px-3 py-5 mt-16 md:mt-40 font-barlow " >
 
 
             <div className="w-full h-fit max-w-350 flex  flex-col md:flex-row items-center justify-between gap-8 md:gap-16  mx-auto  ">

@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@sanity/client": "^7.20.0",
+    "@sanity/icons": "^3.7.4",
+    "@sanity/image-url": "^2.1.1",
+    "@sanity/vision": "^5.19.0",
     "@supabase/ssr": "^0.10.3",
     "@supabase/supabase-js": "^2.105.3",
     "@tiptap/react": "^3.23.1",

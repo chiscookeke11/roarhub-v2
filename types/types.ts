@@ -5,27 +5,17 @@ export type TeamMember = {
   image: string;
 };
 
-export type EventItem = {
-  id: number;
-  slug: string;
-  title: string;
-  date: string;
-  image: string;
-  excerpt: string;
-  description: string;
-  location: string;
-};
 
-export type EventRecord = {
+export type BlogRecord = {
   id: number;
   slug: string;
   title: string;
   event_date: string;
   image: string;
   excerpt: string;
-  description: string;
+  content: string;
   location: string;
-  created_at?: string;
+  created_at: Date;
   updated_at?: string;
 };
 
@@ -43,5 +33,6 @@ export interface Blog_Preview {
   title: string;
   excerpt: string;
   id: string;
-  created_at: Date
+  created_at: Date;
+  slug: string
 }

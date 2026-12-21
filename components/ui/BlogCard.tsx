@@ -11,7 +11,7 @@ interface BlogCardProps {
 
 export default function BlogCard({ data }: BlogCardProps) {
     return (
-        <Link href={"/"} className="w-full h-full" >
+        <Link href={`/blog/${encodeURIComponent(data.slug)}`} className="w-full h-full" >
 
             <div className=" h-full w-full rounded-xl flex flex-col items-start gap-3 p-1.5 justify-between " >
 
