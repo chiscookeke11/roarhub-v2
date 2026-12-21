@@ -24,11 +24,19 @@ export default function Footer() {
 
                 <div className="flex flex-row items-start md:items-center gap-3 md:gap-8" >
 
-                    <a href="#" className=" text-lg md:text-xl" >
+                    <a
+                        href="mailto:roarhubnigeria@gmail.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className=" text-lg md:text-xl" >
                         roarhubnigeria@gmail.com
                     </a>
 
-                    <a href="#" className=" text-lg md:text-xl">
+                    <a
+                        href="https://wa.me/2348033164062"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className=" text-lg md:text-xl">
                         08033164062
                     </a>
                 </div>

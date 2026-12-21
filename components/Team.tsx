@@ -4,7 +4,7 @@ import { TeamMember } from "@/components/ui/TeamMember";
 
 const team = [
     { name: "Prof Benjamin C Ozumba", role: "Co-Founder", image: "/team-members/prof_ben.png" },
-    { name: "Akwara Chinedum", role: "Manager Roar Nigeria Hub", image: "/team-members/Mrs_Akwara.png" },
+    { name: "Akwara Chinedum", role: "Manager Roar Nigeria Hub", image: "/team-members/Mrs_Akwara_enhanced.png" },
     { name: "Engr Charles Uchenna Emembolu", role: "Co Founder", image: "/team-members/mr_charles.png" },
 ];
 

@@ -11,7 +11,7 @@ export default function ScrollingText() {
             <Marquee
                 speed={150}
             >
-                <h1 className=" text-[100px] md:text-[170px]  text-transparent [-webkit-text-stroke:0.5px_white]  font-semibold  " >
+                <h1 className=" text-[100px] md:text-[170px]  text-transparent [-webkit-text-stroke:1.5px_white]  font-semibold  " >
                     Roar Nigeria Hub
                 </h1>
 
@@ -20,7 +20,7 @@ export default function ScrollingText() {
 
                 </span>
 
-                <h1 className=" text-[100px] md:text-[170px]  text-transparent [-webkit-text-stroke:0.5px_white]  font-semibold  " >
+                <h1 className=" text-[100px] md:text-[170px]  text-transparent [-webkit-text-stroke:1.5px_white]  font-semibold  " >
                     Roar Nigeria Hub
                 </h1>
 
