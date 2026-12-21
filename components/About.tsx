@@ -7,11 +7,11 @@ import { useRef, useState, useEffect } from "react";
 import Button from "./ui/Button";
 
 const images = [
-    { image: "/about-images/image1.webp", rotation: -3 },
-    { image: "/about-images/image2.webp", rotation: 4 },
-    { image: "/about-images/image3.jpg", rotation: -1 },
-    { image: "/about-images/image4.webp", rotation: -2 },
-    { image: "/about-images/image5.webp", rotation: 6 },
+    { image: "/about-images/roar-nigeria-16x9.png", rotation: -3 },
+    { image: "/about-images/IMG-20261106-WA0109.jpg", rotation: 4 },
+    { image: "/about-images/IMG-20261106-WA0110.jpg", rotation: -1 },
+    { image: "/about-images/Screenshot_20260401_172823_WhatsApp.jpg", rotation: -2 },
+    { image: "/about-images/IMG_6251.jpg", rotation: 6 },
 ];
 
 export default function About() {

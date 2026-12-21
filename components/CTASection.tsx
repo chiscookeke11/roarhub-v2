@@ -11,7 +11,8 @@ export default function CTASection() {
             <p className="w-[90%] text-xl  md:text-2xl font-normal  mt-3 ">
                 Join our next cohort of founders and turn your research into a global startup.</p>
 
-            <Button className="mt-10 text-lg! md:text-xl! font-semibold! w-full max-w-[230px] " >
+            <Button
+                className="mt-10 text-lg! md:text-xl! font-semibold! w-full max-w-[230px] " >
                 Register
             </Button>
         </section>

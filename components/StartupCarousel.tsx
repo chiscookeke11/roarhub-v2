@@ -15,9 +15,9 @@ export default function StartupsCarousel() {
 
 
     const images = [
-        { image: "/about-images/image1.webp", rotation: -3 },
-        { image: "/about-images/image2.webp", rotation: 4 },
-        { image: "/about-images/image3.jpg", rotation: -1 },
+        { image: "/start-ups/image1.webp", rotation: -3 },
+        { image: "/start-ups/image3.jpg", rotation: 4 },
+        { image: "/start-ups/unnamed.webp", rotation: -1 },
         { image: "/about-images/image4.webp", rotation: -2 },
         { image: "/about-images/image5.webp", rotation: 6 },
     ];
